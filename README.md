@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💬 Chat Admin Panel
+# 💬 ChatFlow
 
 **A sleek, edge-to-edge Android client built with Kotlin and Jetpack Compose for seamless mobile chat administration.**
 
@@ -25,7 +25,7 @@
 
 ## ✨ Overview
 
-**Chat Admin Panel** delivers a distraction-free, native-feeling Android experience wrapped around your web-based chat administration dashboard. Designed with modern **Jetpack Compose** and **Edge-to-Edge** window inset handling, it eliminates clunky browser chrome while preserving full mobile responsiveness, smart keyboard resizing for chat inputs, file uploads, and smooth system navigation.
+**ChatFlow** delivers a distraction-free, native-feeling Android experience wrapped around your web-based chat administration dashboard. Designed with modern **Jetpack Compose** and **Edge-to-Edge** window inset handling, it eliminates clunky browser chrome while preserving full mobile responsiveness, smart keyboard resizing for chat inputs, file uploads, and smooth system navigation.
 
 ---
 
@@ -114,8 +114,8 @@ Chat Admin Panel/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/mrp44rth/ChatFlow
+   cd ChatFlow
    ```
 
 2. **Open in Android Studio**
@@ -153,7 +153,7 @@ Update `app/src/main/res/values/strings.xml` and `settings.gradle.kts`:
 
 ```xml
 <resources>
-    <string name="app_name">Chat Admin Panel</string>
+    <string name="app_name">ChatFlow</string>
 </resources>
 ```
 
