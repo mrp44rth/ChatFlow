@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Center (54,54) safe zone circle r=26 -->
+    <!-- Globe Outer Circle -->
+    <path
+        android:pathData="M54,28 A26,26 0 1,0 54,80 A26,26 0 1,0 54,28 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#1538BDF8" />
+
+    <!-- Equator line -->
+    <path
+        android:pathData="M28.5,54 L79.5,54"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round" />
+
+    <!-- Latitude curves -->
+    <path
+        android:pathData="M33,42 Q54,46 75,42"
+        android:strokeColor="#90E0EF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M33,66 Q54,62 75,66"
+        android:strokeColor="#90E0EF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Central Longitude Ellipse -->
+    <path
+        android:pathData="M54,28 C41,28 39,39 39,54 C39,69 41,80 54,80 C67,80 69,69 69,54 C69,39 67,28 54,28 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Center Prime Meridian -->
+    <path
+        android:pathData="M54,28 L54,80"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+
+    <!-- Sleek orbital highlight ring -->
+    <path
+        android:pathData="M30,68 C38,76 68,82 80,64 C86,55 83,42 77,36"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Satellite / spark dot -->
+    <path
+        android:pathData="M78,35 A2.5,2.5 0 1,0 78,30 A2.5,2.5 0 1,0 78,35 Z"
+        android:fillColor="#FFFFFF" />
+</vector>
