@@ -145,7 +145,7 @@ Chat Admin Panel/
 Update the `TARGET_URL` constant in `app/src/main/java/com/example/browser/BrowserScreen.kt`:
 
 ```kotlin
-const val TARGET_URL = "https://your-panel-domain.example/"
+const val TARGET_URL = "https://whatever-yourdomin-is.example/"
 ```
 
 ### Change the App Name
